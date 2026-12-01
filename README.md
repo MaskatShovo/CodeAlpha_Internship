@@ -29,7 +29,7 @@ The shared `.venv` is only a local convenience. Each repository must support sta
 
 ## Git identity and publication
 
-The workspace and four projects are published as private repositories owned by `MaskatShovo`. Each project retains its own repository and `main` branch; the workspace links them as Git submodules.
+The workspace and four projects are published as public repositories owned by `MaskatShovo`. Each project retains its own repository and `main` branch; the workspace links them as Git submodules.
 
 Clone the workspace and all four projects together:
 

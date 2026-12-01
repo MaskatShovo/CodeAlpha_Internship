@@ -22,7 +22,7 @@ Official deadline supplied by the user: December 31, 2026. Dates use Asia/Dhaka.
 - `CodeAlpha_SecureCodingReview`: scoped review, findings, remediation and verification evidence.
 - `CodeAlpha_NetworkIDS`: IDS configuration, rules, traffic generator and alert/response evidence.
 
-These are independent repositories, not forks. They are published as private repositories owned by `MaskatShovo`, with repository-local commit identities using the owner's GitHub noreply address. The workspace repository links the four projects as Git submodules. Do not rewrite existing authorship. Each repository must retain required third-party attribution.
+These are independent repositories, not forks. They are published as public repositories owned by `MaskatShovo`, with repository-local commit identities using the owner's GitHub noreply address. The workspace repository links the four projects as Git submodules. Do not rewrite existing authorship. Each repository must retain required third-party attribution.
 
 ## Scope controls
 
