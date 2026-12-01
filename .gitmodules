@@ -1,0 +1,12 @@
+[submodule "CodeAlpha_NetworkIDS"]
+	path = CodeAlpha_NetworkIDS
+	url = https://github.com/MaskatShovo/CodeAlpha_NetworkIDS.git
+[submodule "CodeAlpha_NetworkSniffer"]
+	path = CodeAlpha_NetworkSniffer
+	url = https://github.com/MaskatShovo/CodeAlpha_NetworkSniffer.git
+[submodule "CodeAlpha_PhishingAwareness"]
+	path = CodeAlpha_PhishingAwareness
+	url = https://github.com/MaskatShovo/CodeAlpha_PhishingAwareness.git
+[submodule "CodeAlpha_SecureCodingReview"]
+	path = CodeAlpha_SecureCodingReview
+	url = https://github.com/MaskatShovo/CodeAlpha_SecureCodingReview.git
